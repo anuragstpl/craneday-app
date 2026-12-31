@@ -88,3 +88,7 @@ h1, h2, h3 { font-weight: 700; }
 .lvl .st { font-size: 13px; color: #f0a81d; letter-spacing: 1px; }
 .lvl.now { background: var(--accent); color: #fff; }
 .lvl.now .st { color: #fff; }
+/* menu buttons side by side on one line: let them share the width, and drop their icons on narrow phones */
+.row > .btn.wide { flex: 1 1 0; min-width: 0; padding: 0 8px; }
+@media (max-width: 400px) { .row > .btn.wide > span:first-child:has(> svg) { display: none; } .row:has(> .btn.wide) { gap: 8px; } }
+.row.stats { display: flex; flex-wrap: wrap; justify-content: center; column-gap: 14px; row-gap: 2px; } .row.stats > span { white-space: nowrap; }
