@@ -1,0 +1,5 @@
+"{\"banner\":\"64px\",\"top\":\"48.761906px\",\"text\":\"0\\nCrane\\nDay\\n\\nDrop it perfect. Build it tall.\\n\\nBuild \u00b7 Site 1\",\"gl\":true}"
+"{\"floors\":2,\"perfects\":2,\"hats\":3,\"lost\":0}"
+"10 / 10\n150\nTap to drop the floor\nTopped out, perfectly!\n\n10 of 10 floors \u00b7 214 residents moved in\n\n+131\ncoins\n\nDouble coins\nNext \u00b7 Site 2\nUpgrades\nMenu"
+"Upgrades\n131\nSteady hook\nThe hook swings 6% slower\n120\nExtra hard hat\nOne more miss allowed on every tower\n300\nMagnet\nNear-perfect drops snap straight more often\n150\n\nCoins come from the residents who"
+{"canDouble": true, "coins": 131, "floors": 10, "level": 2, "residents": 214, "skyBest": 0, "skyline": [{"floors": 10, "style": "brick"}], "stars": 3, "starsByLevel": [3], "upgrades": [{"have": 0, "max": 4, "price": 120, "what": "steady"}, {"have": 0, "max": 2, "price": 300, "what": "hats"}, {"have": 0, "max": 3, "price": 150, "what": "magnet"}]}
