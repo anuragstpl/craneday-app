@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.anuragstpl.craneday/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.anuragstpl.craneday/.MainActivity
+TotalTime: 1417
+WaitTime: 1431
+Complete
